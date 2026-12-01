@@ -2172,4 +2172,14 @@ export const schedule = [
       'Wash them, bring all four in together, and hand them to Mary Beth ' +
       'in person so she can check you off.',
   },
+  {
+    no: 108,
+    date: 'Tue, Dec 8',
+    sortDate: '2026-12-08',
+    type: 'event',
+    title: 'Team banquet',
+    time: '4:30 PM',
+    location: 'McDonogh — Lyceum',
+    note: '',
+  },
 ]
